@@ -4,7 +4,11 @@ Sorter is a lightweight Windows desktop app that organizes files into folders ba
 
 ## Download
 
-Get **SorterSetup.exe** from the [GitHub Releases](../../releases) page and run it. The installer works per Windows user and does not require administrator access. It installs Sorter under `%LOCALAPPDATA%\SorterDesktop`, adds that location to the current user's `PATH`, registers the `sorter` command, adds a Start menu shortcut, and adds **Open in Sorter** to File Explorer folders.
+Get **SorterSetup.exe** from the [GitHub Releases](../../releases) page and run it. Choose a parent folder in setup; Sorter creates a `Sorter` subfolder there. The default is `%LOCALAPPDATA%\Programs\Sorter`. If you choose a protected system folder, Windows may ask for administrator permission. Sorter's settings remain in `%LOCALAPPDATA%\SorterDesktop` so they stay writable regardless of the program location.
+
+Setup adds the installation folder to the current user's `PATH`, registers the `sorter` command, adds Start menu shortcuts for Sorter and **Uninstall Sorter**, and adds **Open in Sorter** to File Explorer folders. You can also uninstall from Windows **Installed apps**.
+
+Uninstall removes the program and its Windows integrations. Your tracked-folder settings are kept by default; the uninstaller offers an option to remove them too.
 
 After installation, open a new Command Prompt or PowerShell window and run:
 
